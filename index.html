@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Влада — 18</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== ОБЛОЖКА ===== -->
+  <section class="screen cover" id="cover">
+    <div class="cover__glow"></div>
+    <div class="cover__inner">
+      <p class="kicker">с днём рождения</p>
+      <h1 class="cover__name">Влада</h1>
+      <p class="cover__age">18</p>
+      <button class="btn" id="openBtn">Прокрутить вниз ↓</button>
+    </div>
+  </section>
+
+  <!-- ===== ГИМНАСТИКА ===== -->
+  <section class="screen story" id="gym">
+    <div class="story__text">
+      <p class="kicker">глава 1</p>
+      <h2>Лента, шпагат и характер</h2>
+      <p>Ты выросла на ковре: гибкость, дисциплина и умение держать баланс — это всё про тебя. И это осталось с тобой навсегда.</p>
+      <p>Каждое движение было отточено, каждый взгляд — уверен. Гимнастика научила тебя главному: красота рождается из труда.</p>
+      <ul class="chips">
+        <li>гибкость</li><li>дисциплина</li><li>баланс</li><li>характер</li>
+      </ul>
+    </div>
+    <figure class="story__media">
+      <img src="img/gym.jpg" alt="Влада и гимнастика" loading="lazy">
+    </figure>
+  </section>
+
+  <!-- ===== КОНДИТЕР ===== -->
+  <section class="screen story reverse" id="cake">
+    <div class="story__text">
+      <p class="kicker">глава 2</p>
+      <h2>Теперь ты создаёшь вкус</h2>
+      <p>Повар-кондитер — звучит как профессия волшебника. Мука, сахар, немного любви — и вот уже чей-то лучший день.</p>
+      <p>Ты научилась превращать простые ингредиенты в маленькие праздники. И это только начало.</p>
+      <ul class="chips">
+        <li>торты</li><li>десерты</li><li>выпечка</li><li>и немного магии</li>
+      </ul>
+    </div>
+    <figure class="story__media">
+      <img src="img/cake.jpg" alt="Кондитерские работы Влады" loading="lazy">
+    </figure>
+  </section>
+
+  <!-- ===== ПЕСНЯ ===== -->
+  <section class="screen song" id="song">
+    <p class="kicker">глава 3</p>
+    <h2>Наша песня</h2>
+
+    <audio id="audio" src="music/song.mp3" preload="auto" loop></audio>
+
+    <div class="player">
+      <div class="player__info">
+        <img class="player__cover" id="cover" src="img/cover-song.jpg" alt="Обложка песни">
+        <div class="player__meta">
+          <p class="player__title" id="trackTitle">Утекай</p>
+          <p class="player__artist" id="trackArtist">Мумий Тролль</p>
+        </div>
+      </div>
+
+      <div class="player__progress" id="progress">
+        <div class="player__fill" id="fill"></div>
+      </div>
+
+      <div class="player__time">
+        <span id="current">0:00</span>
+        <span id="duration">0:00</span>
+      </div>
+
+      <div class="player__bottom">
+        <button class="player__play" id="playBtn" aria-label="Играть">▶</button>
+        
+        <div class="player__volume">
+          <span>🔊</span>
+          <input type="range" id="volume" min="0" max="1" step="0.01" value="0.6">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ПИСЬМО ===== -->
+  <section class="screen letter" id="letter">
+    <p class="kicker">глава 4</p>
+    <h2>Тимур говорит:</h2>
+    <p class="letter__text">
+      Влада, с 18-летием! Ты — человек, который умеет и ленту крутить, и торт испечь.
+      Пусть в жизни будет столько же лёгкости, сколько в твоих движениях,
+      и столько же сладости, сколько в твоих десертах.
+      Я горжусь тобой. С днём рождения!
+    </p>
+  </section>
+
+  <!-- ===== ФИНАЛ ===== -->
+  <section class="screen finale" id="finale">
+    <h2>С днём рождения, Влада! 🎂</h2>
+    <button class="cake" id="cakeBtn" aria-label="Нажми на торт">🎂</button>
+    <p class="hint">нажми на торт</p>
+    <canvas id="confetti"></canvas>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
